@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>menu</title>
+
+    <style>
+      body {
+        background-color: #fdf6ec;
+        margin: 0%;
+      }
+
+      .info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #a56f52;
+      }
+
+      .info pre {
+        margin: 5px 20px;
+        font-size: 16px;
+        text-align: left;
+      }
+
+      .info p {
+        margin: 5px 20px;
+        font-size: 16px;
+      }
+
+      .head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        color: hsl(0, 98%, 16%);
+        position: sticky;
+        top: 0px;
+        background-color: #fdf6ec;
+        margin-bottom: 0px;
+      }
+
+      .nav a {
+        margin: 0px 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 22px;
+      }
+
+      .nav a:hover {
+        color: chocolate;
+      }
+
+      .table {
+        border-radius: 20px;
+        background-color: chocolate;
+        border-style: none;
+        color: white;
+        padding: 8px 15px;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      .table:hover {
+        background-color: black;
+      }
+
+      .main_heading {
+        background: linear-gradient(chocolate, #fdf6ec);
+        padding-top: 0px;
+        margin-top: 0px;
+      }
+
+      .main_heading h1 {
+        margin: 0px;
+        padding: 0px;
+        text-align: center;
+        font-size: 200px;
+        text-decoration: underline;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        letter-spacing: 40px;
+      }
+
+      .menu_grid {
+        display: grid;
+        grid-template-columns: 2fr 2fr 2fr; /* Two columns: first is 200px, second takes remaining space */
+        grid-template-rows: 300px 300px 300px; /* Two rows: first is 100px tall, second is 200px tall */
+        gap: 20px; /* Space between rows and columns */
+        justify-content: center;
+        align-items: center;
+        margin-left: 80px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+      }
+
+      .menu_grid1 {
+        display: grid;
+        grid-template-columns: 2fr 1fr; /* Two columns: first is 200px, second takes remaining space */
+        grid-template-rows: 300px 300px 300px; /* Two rows: first is 100px tall, second is 200px tall */
+        gap: 20px; /* Space between rows and columns */
+        justify-content: center;
+        align-items: center;
+        margin-left: 80px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+      }
+
+      .menu_pizza {
+        display: flex;
+        justify-content: left;
+        text-align: center;
+        gap: 10px;
+        align-items: center;
+        margin-left: 20px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+      }
+
+      .menu_pizza p {
+        font-size: 50px;
+        font-weight: bold;
+        padding-bottom: 5px;
+        margin-bottom: 5px;
+      }
+
+      .menu_pizza_item {
+        transition: 1s;
+      }
+
+      .menu_pizza_item:hover {
+        transform: scale(1.4);
+      }
+
+      .menu_pizza_item1 {
+        transition: 1s;
+      }
+
+      .menu_pizza_item1:hover {
+        transform: translatex(100px) scale(1.4);
+      }
+
+      .menu_pizza img {
+        height: 70px;
+        width: 70px;
+        border-radius: 90px;
+        padding-bottom: 5px;
+        margin-top: 50px;
+      }
+
+      .pizza_items {
+        display: flex;
+        margin-left: 20px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- header top -->
+    <div style="position: sticky; top: 0px">
+      <section class="section_top">
+        <div class="info">
+          <pre
+            class="detail"
+          ><b>Call Us:</b> +919783129282  |  <b>Email:</b> info@savoriakitchen.com</pre>
+
+          <p><b>Special Offer:</b> Free Delivery on orders over ₹500/-</p>
+        </div>
+      </section>
+
+      <!-- header -->
+
+      <header class="header">
+        <div class="head">
+          <h2>SAVORIA KITCHEN</h2>
+
+          <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <button class="table">Book Table</button>
+        </div>
+      </header>
+    </div>
+
+    <main>
+      <div class="main_heading">
+        <h1>MENU</h1>
+      </div>
+      <div class="menu_grid">
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/pizza.jpg" alt="Pizza image" />
+
+            <div>
+              <p>PIZZA</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Margherita Pizza</li>
+              <li>Farmhouse Pizza</li>
+              <li>Veggie Supreme Pizza</li>
+              <li>Paneer Tikka Pizza</li>
+              <li>Cheese Burst Pizza</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹199</li>
+                <li>₹299</li>
+                <li>₹349</li>
+                <li>₹399</li>
+                <li>₹449</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/burger.jpg" alt="Burger image" />
+
+            <div>
+              <p>BURGER</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Veg Burger</li>
+              <li>Cheese Burger</li>
+              <li>Crispy Burger</li>
+              <li>Paneer Burger</li>
+              <li>Double Cheese Burger</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹99</li>
+                <li>₹149</li>
+                <li>₹179</li>
+                <li>₹199</li>
+                <li>₹249</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/pasta.jpg" alt="Pasta image" />
+
+            <div>
+              <p>PASTA</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>White Sauce Pasta</li>
+              <li>Red Sauce Pasta</li>
+              <li>Mix Sauce Pasta</li>
+              <li>Cheese Pasta</li>
+              <li>Veg Alfredo Pasta</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹199</li>
+                <li>₹299</li>
+                <li>₹229</li>
+                <li>₹249</li>
+                <li>₹279</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/sandwich.jpg" alt="Sandwich image" />
+
+            <div>
+              <p>SANDWICHES</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Veg Grilled Sandwich</li>
+              <li>Cheese Sandwich</li>
+              <li>Club Sandwich</li>
+              <li>Paneer Sandwich</li>
+              <li>Corn Cheese Sandwich</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹99</li>
+                <li>₹129</li>
+                <li>₹179</li>
+                <li>₹199</li>
+                <li>₹149</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/snacks.jpg" alt="Snacks image" />
+
+            <div>
+              <p>SNACKS</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>French Fries</li>
+              <li>Peri Peri Fries</li>
+              <li>Garlic Bread</li>
+              <li>Cheese Garlic Bread</li>
+              <li>Nachos</li>
+              <li>Onion Rings</li>
+              <li>Potato Wedges</li>
+              <li>Cheese Balls</li>
+              <li>Spring Rolls</li>
+              <li>Veg Nuggets</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹99</li>
+                <li>₹129</li>
+                <li>₹149</li>
+                <li>₹199</li>
+                <li>₹179</li>
+                <li>₹149</li>
+                <li>₹169</li>
+                <li>₹199</li>
+                <li>₹229</li>
+                <li>₹249</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/BEVERAGES.jpg" alt="BEVERAGES image" />
+
+            <div>
+              <p>BEVERAGES</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Cold Coffee</li>
+              <li>Cappuccino</li>
+              <li>Mojito</li>
+              <li>Oreo Shake</li>
+              <li>Chocolate Shake</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹119</li>
+                <li>₹149</li>
+                <li>₹129</li>
+                <li>₹179</li>
+                <li>₹199</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/dessert.jpg" alt="Desserts image" />
+
+            <div>
+              <p>DESSERTS</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Chocolate Brownie</li>
+              <li>Ice Cream Sundae</li>
+              <li>Cheesecake</li>
+              <li>Chocolate Lava Cake</li>
+              <li>Tiramisu</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹149</li>
+                <li>₹179</li>
+                <li>₹249</li>
+                <li>₹199</li>
+                <li>₹299</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/icecream.jpg" alt="icecream image" />
+
+            <div>
+              <p>ICE CREAM</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Vanilla Ice Cream</li>
+              <li>Chocolate Ice Cream</li>
+              <li>Butterscotch Ice Cream</li>
+              <li>Black Currant Ice Cream</li>
+              <li>Chocolate Chip Ice Cream</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹79</li>
+                <li>₹89</li>
+                <li>₹99</li>
+                <li>₹109</li>
+                <li>₹119</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/rice.jpg" alt="rice image" />
+
+            <div>
+              <p>RICE</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Veg Fried Rice</li>
+              <li>Schezwan Rice</li>
+              <li>Jeera Rice</li>
+              <li>Veg Biryani</li>
+              <li>Paneer Biryani</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹199</li>
+                <li>₹229</li>
+                <li>₹149</li>
+                <li>₹299</li>
+                <li>₹349</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu_grid1">
+        <div class="menu_pizza_item1">
+          <div class="menu_pizza">
+            <img src="chef.jpg" alt="Chef image" />
+
+            <div>
+              <p>CHEF's SPECIAL</p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 10px">
+            <div class="pizza_items">
+              <ul>
+                <li>Paneer Tikka Platter</li>
+                <li>Mexican Pizza Combo</li>
+                <li>Family Meal Combo</li>
+                <li>Special Veg Thali</li>
+                <li>Party Pack Combo</li>
+              </ul>
+
+              <div>
+                <ul style="list-style-type: none">
+                  <li>₹349</li>
+                  <li>₹499</li>
+                  <li>₹799</li>
+                  <li>₹399</li>
+                  <li>₹1299</li>
+                </ul>
+              </div>
+            </div>
+            <div class="pizza_items">
+              <ul>
+                <li>Paneer Tikka Platter</li>
+                <li>Mexican Pizza Combo</li>
+                <li>Family Meal Combo</li>
+                <li>Special Veg Thali</li>
+                <li>Party Pack Combo</li>
+              </ul>
+
+              <div>
+                <ul style="list-style-type: none">
+                  <li>₹349</li>
+                  <li>₹499</li>
+                  <li>₹799</li>
+                  <li>₹399</li>
+                  <li>₹1299</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="menu_pizza_item">
+          <div class="menu_pizza">
+            <img src="food option/soup.jpg" alt="soup image" />
+
+            <div>
+              <p>SOUPS</p>
+            </div>
+          </div>
+
+          <div class="pizza_items">
+            <ul>
+              <li>Tomato Soup</li>
+              <li>Sweet Corn Soup</li>
+              <li>Hot & Sour Soup</li>
+              <li>Manchow Soup</li>
+              <li>Vegetable Soup</li>
+            </ul>
+
+            <div>
+              <ul style="list-style-type: none">
+                <li>₹99</li>
+                <li>₹129</li>
+                <li>₹149</li>
+                <li>₹149</li>
+                <li>₹119</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

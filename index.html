@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savoria Kitchens</title>
+
+    <style>
+body {
+    background-color: #FDF6EC;
+    margin: 0%;
+}
+
+.info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #A56F52;
+}
+
+.info pre{
+    margin: 5px 20px;
+    font-size: 16px;
+    text-align: left;
+}
+
+.info p{
+    margin: 5px 20px;
+    font-size: 16px;
+}
+
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: hsl(0, 98%, 16%);
+    position: sticky;
+    top: 0px;
+    background-color: #FDF6EC;
+}
+
+.nav a {
+    margin: 0px 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+}
+
+.nav a:hover{
+    color: chocolate;
+}
+
+.table{
+    border-radius: 20px;
+    background-color: chocolate;
+    border-style: none;
+    color: white;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.table:hover{
+    background-color: black;
+}
+
+
+.content{
+    margin: 10px 20px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+    background-color: hwb(43 79% 9%);
+    border-radius: 30px;
+    text-shadow: 4px 4px 5px gray;
+}
+
+.image img{
+    border-radius: 30px;
+    margin-top: 5px;
+}
+
+.heading{
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.para {
+    color: black;
+    justify-content: left;
+    margin-top: 5px;
+    padding-top: 0px;
+}
+
+.order{
+    border-radius: 20px;
+    color: white;
+    background-color: chocolate;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-style: none;
+}
+
+.order:hover{
+    color: chocolate;
+    background-color: #FDF6EC;
+}
+
+.menu{
+    border-radius: 20px;
+    color: black;
+    background-color: hwb(43 79% 9%);
+    padding: 5px 10px;
+    font-size: 16px;
+}
+
+.menu:hover{
+    color: white;
+    background-color: black;
+}
+
+#category{
+    text-align: center;
+    font-size: 28px;
+}
+
+.category{
+    margin: 10px 20px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    border-radius: 30px;
+}
+
+.link{
+    text-decoration: none;
+    color: black;
+}
+
+.food{
+    border-radius: 30px;
+    transition: 0.5s;
+}
+
+.food:hover{
+    background-color: rgba(176, 135, 0, 0.553);
+    transform: scale(1.3);
+}
+
+.food img{
+    border-radius: 200%;
+    height: 150px;
+    width: 150px;
+    padding: 0px 10px;
+}
+
+.foodcaption{
+    text-align: center;
+}
+
+.dishes_head{
+    text-align: center;
+    font-size: 28px;
+}
+
+.dishes_option{
+    margin: 0px 10px;
+    padding: 0px 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+}
+
+.dishes{
+    color: chocolate;
+}
+
+.pizza_row1 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+}
+
+.pizza_row2 img{
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+}
+
+.pizza_row1{
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    margin: 15px 100px;
+}
+
+.pizza_row2{
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    margin: 15px 100px;
+}
+
+.pizza_items{
+    padding: 10px 10px;
+    padding-bottom: 0px;
+    background-color: white;
+    border-radius: 38px;
+
+    transition: 0.5s;
+}
+
+.pizza_items:hover{
+    transform: scale(1.1);
+}
+
+.pizza_items h3{
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.pizza_items:hover{
+    background-color: rgba(126, 98, 5, 0.438);
+}
+
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0px;
+}
+
+/* footer */
+
+.footer{
+    padding: 0% 400px;
+    background-color: #A56F52;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 24px;
+}
+
+.footer button{
+    border-radius: 50px;
+    color: chocolate;
+    background-color: white;
+    margin: 30px 5px;
+    padding: 3px 20px;
+    font-size: 20px;
+    border-style: none;
+    font-weight: bold;
+}
+
+.footer button:hover{
+    color: white;
+    background-color: black;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- header top -->
+<div style="position: sticky;top: 0px;">
+    <section class="section_top">
+        <div class="info">
+        <pre class="detail"><b>Call Us:</b> +919783129282  |  <b>Email:</b> info@savoriakitchen.com</pre>
+        
+            <p><b>Special Offer:</b> Free Delivery on orders over ₹500/-</p>
+        
+        </div>
+    </section>
+
+    <!-- header -->
+
+    <header class="header">
+            <div class="head">
+                <h2>SAVORIA KITCHEN</h2>
+
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+                <button class="table">Book Table</button>
+            </div>
+    </header>
+</div>
+    <!-- main content -->
+
+    <main id="main">
+    <section>
+        <div class="content">
+        <div>
+        <h1 class="heading">Delicious Moments <br>
+        for Every Taste</h1>
+        <p class="para">Experience culinary excellence crafted  with passion <br> and fresh, locally-sourced ingredients</p>
+        
+        <button class="order">Order Now</button>
+        <button class="menu">View Menu</button>
+        </div>
+         <div class="image">
+            <img src="chef.jpg" alt="chef" height="300px">
+        </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="category">Browser By Category<h2>
+            <div class="category">
+                <a href="https://www.zomato.com/jaipur/delivery/dish-pizza" class="link">
+                <figure class="food">
+                    <img src="food option/pizza.jpg" alt="Pizza">
+                    <figcaption class="foodcaption">Pizza</figcaption>
+                </figure>
+                </a>
+
+                <figure class="food">
+                    <img src="food option/burger.jpg" alt="Burger">
+                    <figcaption class="foodcaption">Burger</figcaption>
+                </figure>
+
+                <figure class="food">
+                    <img src="food option/pasta.jpg" alt="Pasta">
+                    <figcaption class="foodcaption">Pasta</figcaption>
+                </figure>
+
+                <figure class="food">
+                    <img src="food option/dessert.jpg" alt="Desserts">
+                    <figcaption class="foodcaption">Desserts</figcaption>
+                </figure>
+
+                <figure class="food">
+                    <img src="food option/drinks.jpg" alt="Drinks">
+                    <figcaption class="foodcaption">Drinks</figcaption>
+                </figure>
+
+                <figure class="food">
+                    <img src="food option/starters.jpg" alt="Starters">
+                    <figcaption class="foodcaption">Starters</figcaption>
+                </figure> 
+            </div> 
+    </section>
+
+    <section>
+        <h2 class="dishes_head">Popular Dishes</h2>
+        <div class="dishes_option">
+            <h3 class="dishes"><u>[Pizza]</u></h3>
+            
+            <div>
+                <h3>[Pasta]</h3>
+            </div>
+            
+            <div>
+                <h3>[Drinks]</h3>
+            </div>
+            
+        </div>
+    </section>
+    <div class="pizza_row1">
+        <div class="pizza_items">
+            <img src="food menu/Farmhouse Pizza.jpg" alt="Farm House Pizza">
+            <h3>Farm House Pizza</h3>
+            <div class="price">
+            <h4>₹250/-</h4>
+            <p>⭐4.5</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Cheese Burst Pizza.jpg" alt="Cheese Burst Pizza">
+            <h3>Cheese Burst Pizza</h3>
+            <div class="price">
+            <h4>₹350/-</h4>
+            <p>⭐4.8</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/BBQ Chicken Pizza.jpg" alt="BBQ Chicken Pizza">
+            <h3>BBQ Chicken Pizza</h3>
+            <div class="price">
+            <h4>₹530/-</h4>
+            <p>⭐3.7</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Chicken supreme pizza.jpg" alt="Chicken supreme Pizza">
+            <h3>Chicken supreme Pizza</h3>
+            <div class="price">
+            <h4>₹550/-</h4>
+            <p>⭐4.0</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Four Cheese Pizza (Quattro Formaggi).jpg" alt="Four Cheese Pizza (Quattro Formaggi)">
+            <h3>Four Cheese Pizza</h3>
+            <div class="price">
+            <h4>₹480/-</h4>
+            <p>⭐3.7</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pizza_row2">
+        <div class="pizza_items">
+            <img src="food menu/Hawaiian Pizza.jpg" alt="Hawaiian Pizza">
+            <h3>Hawaiian Pizza</h3>
+            <div class="price">
+            <h4>₹300/-</h4>
+            <p>⭐4.2</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Paneer Tikka Pizza.jpg" alt="Paneer Tikka Pizza">
+            <h3>Paneer Tikka Pizza</h3>
+            <div class="price">
+            <h4>₹450/-</h4>
+            <p>⭐5.0</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Veggie Pizza.jpg" alt="Veggie Pizza">
+            <h3>Veggie Pizza</h3>
+            <div class="price">
+            <h4>₹300/-</h4>
+            <p>⭐4.2</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Margherita Pizza.jpg" alt="Margherita Pizza">
+            <h3>Margherita Pizza</h3>
+            <div class="price">
+            <h4>₹250/-</h4>
+            <p>⭐4.6</p>
+            </div>
+        </div>
+        <div class="pizza_items">
+            <img src="food menu/Pepperoni Pizza.jpg" alt="Pepperoni Pizza">
+            <h3>Pepperoni Pizza</h3>
+            <div class="price">
+            <h4>₹470/-</h4>
+            <p>⭐3.8</p>
+            </div>
+        </div>
+    </div>
+    <section>
+
+    </section>
+    </main>
+
+    <!-- footer -->
+
+    <footer id="footer">
+        <div class="footer">
+            <h2>Taste the Best, Order Now</h2>
+                <!-- button -->
+            <button>Order Now</button>
+        </div>
+    </footer>
+</body>
+</html>
